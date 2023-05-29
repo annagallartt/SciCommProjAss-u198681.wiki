@@ -1,1 +1,5 @@
-Welcome to the SciCommProjAss-u198681 wiki!
+Mathematical modeling of natural phenomena is something that has always fascinated me. Although it is not an easy procedure, since it requires a lot of analytical skills, I believe that once it is done, it allows us to perfectly understand phenomena that may seem complex.
+
+The project was carried out in the Evolutionary Algorisms course of the Biomedical Engineering degree at Pompeu Fabra University. Each student had total freedom to design their own genetic algorithm, using the mechanisms that each one considered most appropriate.
+
+First of all, together with my co-worker Anna Hausmann Costa, we thought about the strategy that the algorithm would follow. We decided to create an initial population from a class called "individual" in order to initialize the algorithm. Then we create the functions to calculate fitness, mutate an individual's genotype, select individuals, and crossover. We finally decided how we would create the next generation of individuals. We decided that the next generation would be created by all the offspring obtained and those two worst adapted individuals were replaced by the best adapted parents.
