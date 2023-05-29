@@ -36,4 +36,17 @@ def assign_fitness (x,y,individu):
 
 
 
+**Mutation function**
+
+def mutate(individu, p_mut, sigma):
+
+    for i in range(individu.ngenes): #we mutate all the genes 
+        if np.random.rand() < p_mut: #it is decided if the mutation is done or not
+
+A random new value is generated, following a normal distribution. Sigma needs to be defined. The higher the sigma, the more probability of mutation:
+            mutacio = np.random.normal(loc=0, scale=sigma) 
+    
+
+
+
   
