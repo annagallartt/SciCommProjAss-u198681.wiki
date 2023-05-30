@@ -1,6 +1,6 @@
 In first place, a **class called "individual"** was created. It was used to create the population and initialize the algorithm. The attributes of the class were: number of genes, genotype and fitness. The value of the genes could be a continuous value between 0 and 1. 
 
-class individual:
+**Class individual**:
    
     def __init__ (self, n=1, bslow = [0,0], bhigh = [1,1], g= [], fitness = 0):
        
