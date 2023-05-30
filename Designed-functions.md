@@ -25,6 +25,7 @@ In first place, a **class called "individual"** was created. It was used to crea
 
 
 **Assign fitness function**
+
 Here we can see a part of the code of the assign_fitness function. The value of the fitness is calculated with the mean squared error. 
 def assign_fitness (x,y,individu): 
    
