@@ -27,7 +27,8 @@ In first place, a **class called "individual"** was created. It was used to crea
 **Assign fitness function**
 
 Here we can see a part of the code of the assign_fitness function. The value of the fitness is calculated with the mean squared error. 
-    def assign_fitness (x,y,individu): 
+    
+  def assign_fitness (x,y,individu): 
    
       y = a*x + b
       MSE = np.mean(np.square(y - ysoroll)) #calcul del mean-square 
@@ -39,6 +40,7 @@ Here we can see a part of the code of the assign_fitness function. The value of 
 
 **Mutation function**
 
+
   def mutate(individu, p_mut, sigma):
 
       for i in range(individu.ngenes): #we mutate all the genes 
@@ -49,6 +51,7 @@ A random new value is generated, following a normal distribution. Sigma needs to
     
 
 **Selection function** 
+
 
   def select(x, y, poblacio):
       pares = []
@@ -74,6 +77,7 @@ A random new value is generated, following a normal distribution. Sigma needs to
 
 Following, we would have to do the same procedure for selecting the second father. The selection is done with a function called fitness_index, in which given an array of values of fitness one fitness is selected following the "fitness-proportionate selection". The code for the selection function called fitness_index is here: 
 
+
   def fitness_index(vector):
       n = len(vector)
       if n == 0:
@@ -93,6 +97,7 @@ Following, we would have to do the same procedure for selecting the second fathe
 
 
 Then we have the crossover function, in which from the 2 parents, it returns 2 new individuals. The genotypes of the new individuals are determined following the method of _simulated binary crossover_. 
+
 
   def mate (p1,p2,fact):
    
