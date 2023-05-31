@@ -1,1 +1,1 @@
-Welcome to the SciCommProjAss-u198681 wiki!
+Welcome to the wiki page of the Scientific Communication subject from the degree of Biomedical Engineering in UPF, Barcelona. Here, details of the published code are explained. 
